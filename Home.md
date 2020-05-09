@@ -1,6 +1,6 @@
-URLs are often very long in size and becomes difficult to share. ShrinkLn, a URL shortener service makes it easier to share links by reducing its size. In addition, It can also help in monitoring traffic targeted for particular links.
+URLs are often very long in size and becomes difficult to share. **ShrinkLn**, a URL shortener service makes it easier to share links by reducing its size. In addition, It can also help in monitoring traffic targeted for particular links.
 
 User Stories:
-1. A user should be able to provide actual url and get its minimized form.
-2. A user should be redirected to the actual address when providing minimized form.
+1. A user should be able to provide an actual URL and get its minimized form.
+2. A user should be redirected to the actual address when providing a minimized URL.
 
