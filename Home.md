@@ -4,3 +4,10 @@ User Stories:
 1. A user should be able to provide an actual URL and get its minimized form.
 2. A user should be redirected to the actual address when providing a minimized URL.
 
+APIs:
+1. Creates an URL
+`POST /api/v1/urls`
+2. Get an URL
+`GET /api/v1/urls/{id}`
+
+
