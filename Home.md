@@ -5,7 +5,7 @@ User Stories:
 2. A user should be redirected to the actual address when providing a minimized URL.
 
 APIs:
-1. Creates an URL
+1. Create an URL
 `POST /api/v1/urls`
 2. Get an URL
 `GET /api/v1/urls/{id}`
